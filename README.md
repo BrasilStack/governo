@@ -16,7 +16,10 @@
 Conectores oficiais e autenticação autorizada.
 
 Projeto em planejamento; não utilizar como fonte oficial ou em produção.
-
 ## Licença
 
 Código aberto sob a [Apache License 2.0](LICENSE). A licença não concede direito de uso das marcas BrasilStack; materiais de terceiros seguem as próprias licenças.
+
+## Pesquisa de integrações
+
+- [BS-051 — Acesso à Apuração Assistida de CBS e IBS](docs/relatorio-BS-051.md): levantamento documental das APIs e ambientes publicados. Não realiza chamadas a serviços nem habilita integração em produção.
